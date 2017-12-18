@@ -12,7 +12,7 @@
 
 ## 兴趣爱好
 
-* [写作清单](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%86%99%E4%BD%9C%E6%B8%85%E5%8D%95)
+* [短篇清单](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%86%99%E4%BD%9C%E6%B8%85%E5%8D%95)
 * [文字](链接)
 * [文字](链接)
 * [文字](链接)
