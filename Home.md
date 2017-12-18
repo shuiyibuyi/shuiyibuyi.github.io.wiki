@@ -1,25 +1,25 @@
 ## 水易的个人小站      
 2016年的夏天，我通过开智学堂公众号，知道了github的存在。                
 作为一个没有任何技术基础的文科生，我通过知乎、百度等平台，慢慢了解了一些github的基本操作，并希望借助这个工具，搭建自己的个人平台。           
-<br>  
-<br>  
-### 2018年，最想做的事情
+<br>         
+<br>        
+### 2018年，最想做的事情      
  - 学会HTML和css语言         
  - 完成一部小说                   
  - 减肥，体重降至50kg                    
  - 买房，两室一厅                          
+<br>          
+<br>           
+### 我的工作              
+- [关于工作的一些反思](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%B7%A5%E4%BD%9C%E4%B8%8A%E7%9A%84%E4%B8%80%E4%BA%9B%E5%8F%8D%E6%80%9D)              
 <br>  
 <br>  
-### 我的工作
-- [关于工作的一些反思](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%B7%A5%E4%BD%9C%E4%B8%8A%E7%9A%84%E4%B8%80%E4%BA%9B%E5%8F%8D%E6%80%9D)
+### 学海无涯             
 <br>  
 <br>  
-### 学海无涯
-<br>  
-<br>  
-### 兴趣爱好  
-- [短篇](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%86%99%E4%BD%9C%E6%B8%85%E5%8D%95)
-<br>  
-<br>  
-### 关于我
+### 兴趣爱好                
+- [短篇](https://github.com/shuiyibuyi/shuiyibuyi.github.io/wiki/%E5%86%99%E4%BD%9C%E6%B8%85%E5%8D%95)       
+<br>      
+<br>     
+### 关于我         
 
